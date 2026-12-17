@@ -59,14 +59,14 @@ HAS_MOCKGEN       := $(shell command -v mockgen;)
 
 bootstrap:
 ifndef HAS_SWAGGER
-	go install github.com/go-swagger/go-swagger/cmd/swagger@v0.33.1
+	go install github.com/go-swagger/go-swagger/cmd/swagger@v0.36.4
 endif
 ifndef HAS_GOLANGCI_LINT
-	go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.7.2
+	go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0
 endif
 ifndef HAS_MOCKGEN
 	go install go.uber.org/mock/mockgen@v0.6.0
 endif
 ifndef HAS_SWAG_TOOL
-	go install github.com/swaggo/swag/cmd/swag@v1.16.4
+	go install github.com/swaggo/swag/cmd/swag@v1.16.6
 endif
